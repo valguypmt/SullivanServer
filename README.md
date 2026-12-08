@@ -2,8 +2,6 @@
 
 Community website for the Sullivan Minecraft server network.
 
-**[Visit the website](https://sullivanserver.vercel.app/)**
-
 ## About
 
 SullivanServer is a simple static website that introduces the community's Minecraft servers, provides server information and updates, and helps players find the right place to join.
