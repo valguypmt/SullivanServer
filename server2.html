@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Sullivan - 24/7 Minecraft Servers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Modpack BMC RPG, hướng dẫn cài đặt và địa chỉ máy chủ Sullivan BMC.">
+    <meta name="theme-color" content="#111111">
+    <title>Sullivan BMC - Minecraft Server</title>
     <link rel="icon" type="image/png" href="https://i.imgur.com/BAGiTAX.jpeg">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -21,22 +24,20 @@
 />
 
 	<div class="status-capsule active">
-    <img src="https://i.imgur.com/dCXnYuh.png" class="mini-logo" alt="logo">
+    <img src="https://i.imgur.com/dCXnYuh.png" class="mini-logo" alt="Logo Sullivan BMC">
     
     <div class="version-tag">Forge 1.16.5</div>
     
     <div class="status-text-only">
-  <span id="player-count-text">Checking players...</span>
+  <span id="player-count-text" data-status-api="https://api.minetools.eu/ping/virtual-artistic.gl.joinmc.link">Đang kiểm tra trạng thái...</span>
   <span id="indicator-dot" class="status-dot"></span>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+    <div id="cursor-tooltip" aria-hidden="true">Đã sao chép IP máy chủ!</div>
 
-    <div id="cursor-tooltip">Copied IP Server!</div>
-
-    <div class="ip-copy-box" onclick="copyIP(event)">
+    <button type="button" class="ip-copy-box" data-server-ip="virtual-artistic.gl.joinmc.link" aria-label="Sao chép địa chỉ máy chủ virtual-artistic.gl.joinmc.link">
         <span class="ip-text">virtual-artistic.gl.joinmc.link</span>
-    </div>
+    </button>
 </div>
 	
 <nav class="sub-nav">
@@ -51,9 +52,10 @@
 </nav>
     
 </header>
+<main id="main-content">
 <section>
    <div class="box">
-    <h2><u>TRẢI NGHIỆM TUYỆT ĐỐI ĐIỆN ẢNH</u></h2>
+    <h2>TRẢI NGHIỆM TUYỆT ĐỐI ĐIỆN ẢNH</h2>
     <div class="content">
 	<ul>
     <li> Thử thách bản thân với thể loại RPG - Siêu modpack, mang lại trải nghiệm sinh tồn thế hệ mới và hardcore hơn bao giờ hết
@@ -67,14 +69,14 @@
 	</ul>
     </div>
 
-    <img src="https://i.imgur.com/WYHWxnW.jpeg" loading="lazy">
+    <img src="https://i.imgur.com/WYHWxnW.jpeg" alt="Sullivan BMC" loading="lazy">
 </div>
 
 </section>
 
 <section>
     <div class="box">
-        <h2> <u>THẾ GIỚI VÔ TẬN & CÁC CHIỀU KHÔNG GIAN</u> </h2>
+        <h2>THẾ GIỚI VÔ TẬN & CÁC CHIỀU KHÔNG GIAN</h2>
           <div class="content">
 	<ul>
       <li>Thay đổi toàn bộ thế giới cũ với hàng trăm biome mới siêu chi tiết từ Overworld đến các chiều không gian khác
@@ -85,13 +87,14 @@
 </li>
 	  <li>Hệ thống sinh vật, thiên nhiên môi trường sống động và chân thực hơn, tăng tối đa cảm giác khám phá và sinh tồn thực tế</li>
 	</ul>
-        <img src="https://i.imgur.com/XmqwTPR.jpeg" loading="lazy">
+        <img src="https://i.imgur.com/XmqwTPR.jpeg" alt="Thế giới và chiều không gian Sullivan BMC" loading="lazy">
+    </div>
     </div>
 </section>
  
   <section>
     <div class="box">
-        <h2> <u>HỆ THỐNG RPG: NHIỆM VỤ, KỸ NĂNG VÀ BOSS KHỦNG</u> </h2>
+        <h2>HỆ THỐNG RPG: NHIỆM VỤ, KỸ NĂNG VÀ BOSS KHỦNG</h2>
           <div class="content">
 	<ul>
       <li>Hệ thống Questbook (Sổ nhiệm vụ) chi tiết dẫn dắt người chơi qua từng giai đoạn phát triển từ tân thủ đến huyền thoại
@@ -102,7 +105,8 @@
 </li>
     <li>Hàng loạt Boss thế giới sở hữu bộ kỹ năng phức tạp, yêu cầu sự phối hợp tổ đội chặt chẽ để có thể chinh phục</li>
 	</ul>
-        <img src="https://i.imgur.com/rI92rNV.jpeg" loading="lazy">
+        <img src="https://i.imgur.com/rI92rNV.jpeg" alt="Nhiệm vụ, kỹ năng và boss Sullivan BMC" loading="lazy">
+    </div>
     </div>
 </section>
     
@@ -110,7 +114,7 @@
     
 <section id="modlist">
     <div class="box">
-        <h2><u>Modpack và cách cài đặt</u></h2>
+        <h2>Modpack và cách cài đặt</h2>
         
         <div class="modpack-download-container-v2">
             <div class="modpack-download-text-v2">
@@ -140,7 +144,7 @@
             <div class="modpack-download-info-card-v2">
                 <div class="info-card-header-v2">Thông tin về modpack</div>
                 <div class="info-card-body-v2">
-                    <div class="info-line-v2"><span>Phiên bản Game:</span> <strong style="color: #ffea00;">Forge 1.16.5</strong></div>
+                    <div class="info-line-v2"><span>Phiên bản Game:</span> <strong class="accent-text">Forge 1.16.5</strong></div>
                     <div class="info-line-v2"><span>Modpack:</span> <strong>BMC1 1.16.5 v58</strong></div>
                     <div class="info-line-v2"><span>Hỗ trợ:</span> <strong>Qua server discord LandOfSullivers!</strong></div>
                 </div>
@@ -176,9 +180,9 @@
     <img id="lightboxImg" src="" alt="Zoom Image">
     <div id="lightboxCaption" class="lightbox-caption"></div>
 </div>
-        </div>
     </div>
 </section>
+</main>
   
   
 <footer>
@@ -216,7 +220,7 @@
 
     <div class="footer-box">
       <h3>📜 Lời Gửi Gắm</h3>
-      <p style="font-size: 13px; text-align: left;">
+      <p class="footer-message">
         Đây là góc nhỏ để anh em mình cùng giao lưu và chơi game. Server không quá cầu kỳ hay đông đúc, chỉ đơn giản là nơi để kết bạn và thư giãn.
 
 Tụi mình thường xuyên có mặt tại VoiceChat Discord để thám hiểm và trò chuyện, nên bạn cứ tự nhiên tham gia cùng mọi người nha!
@@ -227,43 +231,8 @@ Tụi mình thường xuyên có mặt tại VoiceChat Discord để thám hiể
 
   <hr>
   <div class="version-mark">
-    Sullivan.website
+    &copy; 2026 Valguy. MIT License
   </div>
 </footer>
-	<script>
-function copyIP(e) {
-    const ip = "virtual-artistic.gl.joinmc.link";
-    const tooltip = document.getElementById("cursor-tooltip");
-
-    navigator.clipboard.writeText(ip).then(() => {
-        tooltip.style.left = e.clientX + "px";
-        tooltip.style.top = (e.clientY - 15) + "px";
-        
-        tooltip.style.opacity = "1";
-
-        setTimeout(() => {
-            tooltip.style.opacity = "0";
-        }, 1000);
-    });
-}
-		
-var url = "https://api.minetools.eu/ping/virtual-artistic.gl.joinmc.link";
-$.getJSON(url, function(r) {
-  var motdElement = $('#motd-line');
-  var playerCountText = $('#player-count-text');
-  var indicatorDot = $('#indicator-dot');
-  if (r.error) {
-    motdElement.text('Server is currently unreachable.');
-    playerCountText.text('Offline').addClass('offline-state').removeClass('online-state');
-    indicatorDot.addClass('offline-dot').removeClass('online-dot');
-    return false;
-  }
-  var cleanDescription = r.description.replace(/§(.+?)/gi, '');
-  motdElement.html(cleanDescription);
-  playerCountText.html('Players Online: ' + r.players.online);
-  playerCountText.addClass('online-state').removeClass('offline-state');
-  indicatorDot.addClass('online-dot').removeClass('offline-dot');
-});
-  </script>
 </body>
         </html>

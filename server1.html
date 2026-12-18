@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Sullivan - 24/7 Minecraft Servers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Thông tin, trạng thái và địa chỉ máy chủ Sullivan SMP Minecraft 1.21.11.">
+    <meta name="theme-color" content="#111111">
+    <title>Sullivan SMP - Minecraft Server</title>
     <link rel="icon" type="image/png" href="https://i.imgur.com/BAGiTAX.jpeg">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -27,22 +30,20 @@
   
   
 <div class="status-capsule active">
-    <img src="https://i.imgur.com/BAGiTAX.jpeg" class="mini-logo" alt="logo">
+    <img src="https://i.imgur.com/BAGiTAX.jpeg" class="mini-logo" alt="Logo Sullivan SMP">
     
     <div class="version-tag">Vanilla 1.21.11</div>
     
     <div class="status-text-only">
-  <span id="player-count-text">Checking players...</span>
+  <span id="player-count-text" data-status-api="https://api.minetools.eu/ping/countries-sullivan.gl.joinmc.link">Đang kiểm tra trạng thái...</span>
   <span id="indicator-dot" class="status-dot"></span>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+    <div id="cursor-tooltip" aria-hidden="true">Đã sao chép IP máy chủ!</div>
 
-    <div id="cursor-tooltip">Copied IP Server!</div>
-
-    <div class="ip-copy-box" onclick="copyIP(event)">
+    <button type="button" class="ip-copy-box" data-server-ip="countries-sullivan.gl.joinmc.link" aria-label="Sao chép địa chỉ máy chủ countries-sullivan.gl.joinmc.link">
         <span class="ip-text">countries-sullivan.gl.joinmc.link</span>
-    </div>
+    </button>
 </div>
 <nav class="sub-nav">
     <a href="index.html" class="nav-item"><span>TRANG CHỦ</span></a>
@@ -56,9 +57,10 @@
 </nav>
     
 </header>
+<main id="main-content">
 <section>
    <div class="box">
-    <h2><u>Thông tin chính về server</u></h2>
+    <h2>Thông tin chính về server</h2>
     <div class="content">
 	<ul>
     <li> Server SMP truyền thống, mang lại trải nghiệm sinh tồn vanilla-ish cho mn </li>
@@ -69,14 +71,14 @@
 	</ul>
     </div>
 
-    <img src="https://i.imgur.com/Mubbslp.jpeg" loading="lazy">
+    <img src="https://i.imgur.com/Mubbslp.jpeg" alt="Sullivan SMP" loading="lazy">
 </div>
 
 </section>
 
 <section>
     <div class="box">
-        <h2> <u>Địa hình, Công trình mới</u> </h2>
+        <h2>Địa hình, Công trình mới</h2>
           <div class="content">
 	<ul>
       <li>Server đã cải tạo lại hầu như tất cả các biome và có cả những địa hình mới</li>
@@ -84,26 +86,28 @@
       <li>Nhiều công trình trong minecraft cũng đã được nâng cấp!</li>
 	  <li>Quái vật đã được cải thiện và tùy chỉnh, tăng thử thách và thú vị cho game</li>
 	</ul>
-        <img src="https://i.imgur.com/YRrt9gv.jpeg" loading="lazy">
+        <img src="https://i.imgur.com/YRrt9gv.jpeg" alt="Địa hình và công trình Sullivan SMP" loading="lazy">
+    </div>
     </div>
 </section>
  
   <section>
     <div class="box">
-        <h2> <u>Kho báu, thử thách và vật phẩm thú vị</u> </h2>
+        <h2>Kho báu, thử thách và vật phẩm thú vị</h2>
           <div class="content">
 	<ul>
       <li>Các công trình đầy những thử thách, bí mật, và vật phẩm mới! </li>
       <li>Có hơn 30+ vũ khí, phù phép và bosses mới đặc biệt và mạnh mẽ trong các công trình lớn</li>
       <li>EnderDragon đã được tăng sức mạnh, thách thức cả những trang bị tốt nhất</li>
 	</ul>
-        <img src="https://i.imgur.com/KpvkPjA.jpeg" loading="lazy">
+        <img src="https://i.imgur.com/KpvkPjA.jpeg" alt="Kho báu và thử thách Sullivan SMP" loading="lazy">
+    </div>
     </div>
 </section>
 <section id="modlist">
     <div class="box">
-        <h2><u>Danh Sách Mod/Datapack</u></h2>
-        <p style="font-size: 14px; opacity: 0.7;">Nhấn vào bên dưới để xem chi tiết toàn bộ hệ thống mod của server!</p>
+        <h2>Danh Sách Mod/Datapack</h2>
+        <p class="muted-note">Nhấn vào bên dưới để xem chi tiết toàn bộ hệ thống mod của server!</p>
         
         <details class="mod-spoiler">
             <summary>Nhấn để xem toàn bộ Mods và Datapack của server</summary>
@@ -114,6 +118,8 @@
           <th>Tên mod</th>
           <th>Chức năng</th>
         </tr> 
+                </thead>
+                <tbody>
 <tr><td>AFK Display</td><td> Hiện afk player </td></tr>
 <tr><td>Almanac</td><td> Hỗ trợ mod khác </td></tr>
 <tr><td>AntiXray</td><td> Chống Xray </td></tr>
@@ -149,8 +155,8 @@
 <!--<tr><td>Geyser (Experimental)</td><td> Bedrock Proxy </td></tr>-->
 <tr><td>Get It Together Drops</td><td> Tối ưu hóa </td></tr>
 <tr><td>Graves</td><td> Mộ giữ đồ khi chết </td></tr>
-<tr><td>GrimAC</td><td> Chống hack </td></tr
-<tr><td>Gamingbarn's Morphs</td><td> Công cụ Admin </td></tr
+<tr><td>GrimAC</td><td> Chống hack </td></tr>
+<tr><td>Gamingbarn's Morphs</td><td> Công cụ Admin </td></tr>
 <tr><td>Incendium</td><td> Nâng cấp địa hình,Công trình mới </td></tr>
 <tr><td>InvView</td><td> Công cụ Admin </td></tr>
 <tr><td>ItemFlexer</td><td> Show item lên chat </td></tr>
@@ -165,7 +171,7 @@
 <tr><td>No Feather Trample</td><td> FeartherFallin Ko làm hư ruộng</td></tr>  
 <tr><td>Nullscape</td><td> Nâng cấp địa hình </td></tr>
 <tr><td>Packet Fixer</td><td> Tối ưu hóa </td></tr>
-<tr><td>Puzzles Lib</td></td><td> Hỗ trợ mod khác </td></tr>
+<tr><td>Puzzles Lib</td><td> Hỗ trợ mod khác </td></tr>
 <tr><td>Pk's Better Compass</td><td> Thêm chỉ số cho compass </td></tr>
 <tr><td>Pk's Better Item Frames</td><td> ItemFrame có thể vô hình </td></tr>
 <tr><td>Pk's Oxidize Copper</td><td> Oxidize copper bằng thick potions </td></tr>
@@ -194,10 +200,12 @@
 <tr><td>Vanish</td><td> Công cụ Admin </td></tr>
 <tr><td>Wandering Trader Announcements</td><td> Thông báo cho Wandering trader </td></tr>
 <tr><td>YetAnotherConfigLib</td><td> Hỗ trợ mod khác </td></tr>
+                </tbody>
             </table>
         </details>
     </div>
 </section>
+</main>
 <footer>
   <div class="footer-container">
     <div class="footer-box">
@@ -234,7 +242,7 @@
 
     <div class="footer-box">
       <h3>📜 Lời Gửi Gắm</h3>
-      <p style="font-size: 13px; text-align: left;">
+      <p class="footer-message">
         Đây là góc nhỏ để anh em mình cùng giao lưu và chơi game. Server không quá cầu kỳ hay đông đúc, chỉ đơn giản là nơi để kết bạn và thư giãn.
 
 Tụi mình thường xuyên có mặt tại VoiceChat Discord để thám hiểm và trò chuyện, nên bạn cứ tự nhiên tham gia cùng mọi người nha!
@@ -245,43 +253,8 @@ Tụi mình thường xuyên có mặt tại VoiceChat Discord để thám hiể
 
   <hr>
   <div class="version-mark">
-    Sullivan.website
+    &copy; 2026 Valguy. MIT License
   </div>
 </footer>
-	<script>
-function copyIP(e) {
-    const ip = "countries-sullivan.gl.joinmc.link";
-    const tooltip = document.getElementById("cursor-tooltip");
-
-    navigator.clipboard.writeText(ip).then(() => {
-        tooltip.style.left = e.clientX + "px";
-        tooltip.style.top = (e.clientY - 15) + "px";
-        
-        tooltip.style.opacity = "1";
-
-        setTimeout(() => {
-            tooltip.style.opacity = "0";
-        }, 1000);
-    });
-}
-		
-var url = "https://api.minetools.eu/ping/countries-sullivan.gl.joinmc.link";
-$.getJSON(url, function(r) {
-  var motdElement = $('#motd-line');
-  var playerCountText = $('#player-count-text');
-  var indicatorDot = $('#indicator-dot');
-  if (r.error) {
-    motdElement.text('Server is currently unreachable.');
-    playerCountText.text('Offline').addClass('offline-state').removeClass('online-state');
-    indicatorDot.addClass('offline-dot').removeClass('online-dot');
-    return false;
-  }
-  var cleanDescription = r.description.replace(/§(.+?)/gi, '');
-  motdElement.html(cleanDescription);
-  playerCountText.html('Players Online: ' + r.players.online);
-  playerCountText.addClass('online-state').removeClass('offline-state');
-  indicatorDot.addClass('online-dot').removeClass('offline-dot');
-});
-  </script>
 </body>
 </html>

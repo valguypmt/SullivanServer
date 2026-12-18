@@ -2,13 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Sullivan - 24/7 Minecraft Servers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Khám phá hệ thống máy chủ Minecraft Sullivan SMP, Sullivan BMC, Nightfall RPG và Deceased SMP.">
+    <meta name="theme-color" content="#111111">
+    <title>Sullivan Servers - 24/7 Minecraft Community</title>
     <link rel="icon" type="image/png" href="https://i.imgur.com/BAGiTAX.jpeg">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-<div id="scroll-progress"></div>
+<a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+<div id="scroll-progress" aria-hidden="true"></div>
 <div id="mini-header">Minecraft servers for all sullivers!!!</div>
 
 <header>
@@ -19,7 +23,6 @@
   class="header-title"
 />
 	
-</div>
 <nav class="sub-nav">
     <a href="index.html" class="nav-item"><span>TRANG CHỦ</span></a>
     <a href="server1.html" class="nav-item"><span>SULLIVAN-SMP</span></a>
@@ -30,27 +33,44 @@
 </nav>
     
 </header>
+<button type="button" class="archive-float-button" id="open-archive" aria-haspopup="dialog">
+    <span class="archive-float-status"></span>
+    SERVER ĐÃ NGỪNG HOẠT ĐỘNG
+</button>
 
+<dialog class="archive-dialog" id="archive-dialog" aria-labelledby="archive-dialog-title">
+    <button type="button" class="archive-dialog-close" id="close-archive" aria-label="Đóng thông báo">×</button>
+    <span class="archive-status-badge">SERVER ĐÃ NGỪNG HOẠT ĐỘNG</span>
+    <h2 id="archive-dialog-title">Kết thúc hành trình, không kết thúc kỷ niệm</h2>
+    <p>
+        Sullivan Servers hiện đã ngừng hoạt động. Các world lịch sử vẫn được lưu lại để mọi người tải về,
+        lưu giữ làm kỷ niệm.
+    </p>
+    <div class="archive-dialog-actions">
+        <a href="develop.html#server-archive" class="archive-dialog-primary">Xem lịch sử & tải World</a>
+    </div>
+</dialog>
+<main id="main-content">
 <section>
    <div class="box">
-    <h2><u>Thông tin chính về các servers</u></h2>
+    <h2>Thông tin chính về các servers</h2>
     <div class="content">
 	<ul>
         <li>Server trong quá trình hoạt động sẽ luôn chạy 24/7, có cấu hình mạnh và đã được tối ưu hóa tốt</li>
         <li>Không cần minecraft trả phí, chỉ cần được admin duyệt để có thể vào và chơi cùng mn</li>
         <li>Các tiến trình, luật lệ đều sẽ do người chơi quyết định, tài khoản admin sẽ hầu như không online (mn đừng hack/Xray là được) </li>
-    <li>Các server sẽ dùng whitelist để tránh người lạ kẻ gian, nên muốn chơi thì cứ tự nhiên tham gia <a href="https://discord.gg/cVV5dSq7Ph" style="color: #ffea00; text-decoration: none; font-weight: bold;">Server Discord</a> để dc duyệt và chơi cùng bọn mình nha!</li>
+    <li>Các server sẽ dùng whitelist để tránh người lạ kẻ gian, nên muốn chơi thì cứ tự nhiên tham gia <a href="https://discord.gg/cVV5dSq7Ph" class="accent-link">Server Discord</a> để dc duyệt và chơi cùng bọn mình nha!</li>
 	</ul>
     </div>
 
-    <img src="https://i.imgur.com/GcqQgQ5.jpeg" loading="lazy">
+    <img src="https://i.imgur.com/GcqQgQ5.jpeg" alt="Cộng đồng Sullivan chơi Minecraft" loading="lazy">
 </div>
 
 </section>
 
 <section>
     <div class="box">
-      <h2><u>Hệ Thống Máy Chủ Sullivan</u></h2>
+      <h2>Hệ Thống Máy Chủ Sullivan</h2>
         <div class="server-hub">
 
             <a href="server1.html" class="server-entry online">
@@ -59,7 +79,7 @@
                 <div class="server-brief">
                     Server SMP truyền thống, xây dựng cộng đồng và kết nối cùng ae
                 </div>
-                <img src="https://i.imgur.com/Mubbslp.jpeg" class="server-action-img">
+                <img src="https://i.imgur.com/Mubbslp.jpeg" class="server-action-img" alt="Sullivan SMP" loading="lazy">
             </a>
 
             <a href="server2.html" class="server-entry online">
@@ -68,7 +88,7 @@
                 <div class="server-brief">
                     Chinh phục thế giới đầy mới mẻ, hùng vĩ và đầy thử thách cùng BMC Modpack!
                 </div>
-                <img src="https://i.imgur.com/WYHWxnW.jpeg" class="server-action-img">
+                <img src="https://i.imgur.com/WYHWxnW.jpeg" class="server-action-img" alt="Sullivan BMC" loading="lazy">
             </a>
           
           
@@ -78,7 +98,7 @@
                 <div class="server-brief">
                     Trải nghiệm chiến đấu đỉnh cao với hệ thống Souls-like, cốt truyện sử thi và dàn Boss hùng hậu đầy thử thách!
                 </div>
-                <img src="https://i.imgur.com/1lqknTR.jpeg" class="server-action-img">
+                <img src="https://i.imgur.com/1lqknTR.jpeg" class="server-action-img" alt="Nightfall RPG" loading="lazy">
             </a>
           
           
@@ -88,20 +108,21 @@
                 <div class="server-brief">
                     Sinh tồn trong thành phố hậu tận thế, làm chủ kỹ năng, thiện xạ bắn súng, sinh tồn và xây dựng đế chế tự động hóa của riêng bạn!
                 </div>
-                <img src="https://i.imgur.com/trLz8tS.jpeg" class="server-action-img">
+                <img src="https://i.imgur.com/trLz8tS.jpeg" class="server-action-img" alt="Deceased SMP" loading="lazy">
             </a>
 
           
           
-        <p style="font-size: 12px; opacity: 0.5; margin-top: 15px;">Nhấn vào từng server để xem chi tiết hơn</p>
+        <p class="muted-note">Nhấn vào từng server để xem chi tiết hơn</p>
+    </div>
     </div>
 </section>
 <section>
     <div class="box">
-        <h2> <u>Thắc mắc và giải đáp</u> </h2>
+        <h2>Thắc mắc và giải đáp</h2>
           <div class="content">
-	<ul>
   <table class="qa-table">
+    <tbody>
     <tr>
         <th>Thắc mắc</th>
         <th>Giải đáp</th>
@@ -134,37 +155,37 @@
         <td>Chưa biết tải, fps thấp, vấn để kĩ thuật/phần mềm?</td>
         <td>Cứ Dm qua discord bên dưới, chúng tôi sẽ cố gắng giúp nếu có thể</td>
     </tr>
+    </tbody>
 </table>
 
-	</ul>
+    </div>
     </div>
         </section>
     
 <section>
     <div class="box">
-        <h2> <u>Hướng dẫn cài đặt game cơ bản (Minecraft)</u> </h2>
+        <h2>Hướng dẫn cài đặt game cơ bản (Minecraft)</h2>
           <div class="content">
 	<ul>
         <li> Video dưới đây sẽ hướng dẫn bạn cách tải minecrat miễn phí trên window! (nguồn:Youtube) </li>
         <li> Những Links có thể bạn cần: </li>
-        <li> <a href="https://llaun.ch/vi" target="_blank" rel="noopener noreferrer" style="color: #ffea00;">Link tải Legacy Launcher (Cracked Minecraft)</a> </li>
-        <li> <a href="https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html" target="_blank" rel="noopener noreferrer" style="color: #ffea00;">Link tải Java SE 21 (cài nếu vào minecraft bị lỗi)</a> </li>
-        <li> <a href="https://modrinth.com/modpack/fabulously-optimized" target="_blank" rel="noopener noreferrer" style="color: #ffea00;">Link tải Optimized modpack (optional nhưng cải thiện hiệu năng rất nhiều)</a> </li>
-        <li> <a href="https://pojavlauncher.net/" target="_blank" rel="noopener noreferrer" style="color: #ffea00;">Link tải Minecraft Java trên điện thoại (PojavLauncher, cần điện thoại tốt)</a> </li>
+        <li> <a href="https://llaun.ch/vi" target="_blank" rel="noopener noreferrer" class="accent-link">Link tải Legacy Launcher (Cracked Minecraft)</a> </li>
+        <li> <a href="https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html" target="_blank" rel="noopener noreferrer" class="accent-link">Link tải Java SE 21 (cài nếu vào minecraft bị lỗi)</a> </li>
+        <li> <a href="https://modrinth.com/modpack/fabulously-optimized" target="_blank" rel="noopener noreferrer" class="accent-link">Link tải Optimized modpack (optional nhưng cải thiện hiệu năng rất nhiều)</a> </li>
+        <li> <a href="https://pojavlauncher.net/" target="_blank" rel="noopener noreferrer" class="accent-link">Link tải Minecraft Java trên điện thoại (PojavLauncher, cần điện thoại tốt)</a> </li>
 
 	</ul>
-        <iframe 
-    width="640" 
-    height="360"
+        <iframe
     src="https://www.youtube.com/embed/hn4NRB-NhT0"
     title="YouTube video player"
-    frameborder="0"
+    loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen>
 </iframe>
     </div>
+    </div>
 </section>
-
+</main>
 <footer>
   <div class="footer-container">
     <div class="footer-box">
@@ -201,7 +222,7 @@
 
     <div class="footer-box">
       <h3>📜 Lời Gửi Gắm</h3>
-      <p style="font-size: 13px; text-align: left;">
+      <p class="footer-message">
         Đây là góc nhỏ để anh em mình cùng giao lưu và chơi game. Server không quá cầu kỳ hay đông đúc, chỉ đơn giản là nơi để kết bạn và thư giãn.
 
 Tụi mình thường xuyên có mặt tại VoiceChat Discord để thám hiểm và trò chuyện, nên bạn cứ tự nhiên tham gia cùng mọi người nha!
@@ -212,7 +233,7 @@ Tụi mình thường xuyên có mặt tại VoiceChat Discord để thám hiể
 
   <hr>
   <div class="version-mark">
-    Sullivan.website
+    &copy; 2026 Valguy. MIT License
   </div>
 </footer>
 </body>
